@@ -1,0 +1,72 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.hero {
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.btn-orange {
+  background-color: #f7941d;
+  color: white;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: #e98000;
+  color: white;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+#impact h5 {
+  font-weight: bold;
+  color: #f7941d;
+}
+
+#values ul li strong {
+  color: #00a651;
+  font-size: 1.1rem;
+}
+/* Hover effect for navbar links */
+.navbar-nav .nav-link:hover {
+  color: #f7941d !important; /* Orange on hover */
+}
+
+/* Hover effect for buttons */
+.btn-orange {
+  background-color: #f7941d;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-orange:hover {
+  background-color: #e66c00;
+  color: #fff;
+}
+
+.btn-light:hover {
+  background-color: #e6e6e6;
+  color: #f7941d;
+}
+
+/* Volunteer form hover/focus style */
+form input:focus,
+form input:hover,
+form textarea:focus,
+form textarea:hover {
+  border: 1px solid #f7941d;
+  box-shadow: 0 0 5px rgba(247, 148, 29, 0.5);
+  transition: 0.2s;
+}
